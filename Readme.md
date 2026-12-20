@@ -1,5 +1,11 @@
 # Henock Ayalew Tekalegn — CRM & Business Analytics Portfolio
 
+## Featured CRM campaign analytics demo
+
+[Power BI](PowerBI/README.md) | [Tableau](Tableau/README.md) | [Snowflake SQL](Snowflake/campaign_lift_demo.sql) | [dbt](dbt/README.md)
+
+These artifacts use synthetic aggregate data, not observed campaign results. The Tableau and dbt weekly data are modeled from templates. The Snowflake and dbt SQL is authored but has not been executed against a warehouse.
+
 ## About Me
 Marketing and Business Analytics leader with extensive experience in CRM analytics,
 campaign performance, and data-driven decision support. Skilled in SQL, Power BI,
