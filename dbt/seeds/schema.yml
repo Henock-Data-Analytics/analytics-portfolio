@@ -1,0 +1,2 @@
+version: 2
+seeds: [{name: crm_campaign_weekly_synthetic, description: "Modeled weekly aggregates, not observed results", columns: [{name: Campaign, tests: [not_null]}, {name: Segment, tests: [not_null]}, {name: Week, tests: [not_null]}, {name: Variant, tests: [not_null, {accepted_values: {values: ['Control', 'Test']}}]}]}]
