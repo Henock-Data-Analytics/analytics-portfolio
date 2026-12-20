@@ -1,0 +1,6 @@
+name: 'crm_campaign_demo'
+version: '1.0.0'
+config-version: 2
+profile: 'crm_campaign_demo'
+model-paths: ['models']
+seed-paths: ['seeds']
